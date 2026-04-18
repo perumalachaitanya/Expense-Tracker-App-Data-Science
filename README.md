@@ -107,7 +107,7 @@ Data Generation → Data Cleaning → Analysis → Visualization → Dashboard �
 ## ▶️ How to Run the Project
 
 ### 1. Clone the repository
-git clone https://github.com/your-username/Expense-Tracker-App-Data-Science.git  
+git clone https://github.com/perumalachaitanya/Expense-Tracker-App-Data-Science
 cd Expense-Tracker-App-Data-Science  
 
 ### 2. Install dependencies
